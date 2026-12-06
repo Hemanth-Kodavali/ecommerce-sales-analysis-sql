@@ -81,4 +81,13 @@ The project explores:
 
 ## Conclusion
 This project demonstrates practical SQL skills in data analysis, data validation, customer segmentation, product performance analysis, and business reporting.
+## SQL Analysis Results
 
+### 1. Monthly Revenue Analysis
+![Monthly Revenue Analysis](./Screenshot%202026-12-06%20124618.png)
+
+### 2. Product-wise Revenue Analysis
+![Product Revenue Analysis](./Screenshot%202026-12-06%20125645.png)
+
+### 3. Order Status Analysis
+![Order Status Analysis](./Screenshot%202026-12-06%20125359.png)
