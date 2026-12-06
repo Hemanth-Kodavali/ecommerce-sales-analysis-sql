@@ -80,7 +80,7 @@ The project explores:
 **Note:** If the database and tables already exist, do not execute the database setup and data insertion scripts again. Use the existing database and continue with the analysis files.
 
 ## Conclusion
-This project demonstrates practical SQL skills in data analysis, data validation, customer segmentation, product performance analysis, and business reporting.
+This project demonstrates practical SQL skills in data analysis, data validation, customer spending analysis, product performance analysis, and business reporting.
 ## SQL Analysis Results
 
 ### 1. Monthly Revenue Analysis
